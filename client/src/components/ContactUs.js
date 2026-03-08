@@ -76,7 +76,7 @@ const ContactUs = () => {
     setSubmitStatus({ loading: true, success: false, error: null });
     
     try {
-      // Replace with your actual API endpoint for contact form
+      
       await axios.post("/api/contact", formData);
       
       setSubmitStatus({
@@ -250,10 +250,10 @@ const ContactUs = () => {
         <div className="social-media">
           <h4>Connect With Us</h4>
           <div className="social-icons">
-            <a href="#" className="social-icon"><i className="fa fa-facebook"></i></a>
-            <a href="#" className="social-icon"><i className="fa fa-twitter"></i></a>
-            <a href="#" className="social-icon"><i className="fa fa-instagram"></i></a>
-            <a href="#" className="social-icon"><i className="fa fa-linkedin"></i></a>
+            <a href="https://facebook.com" className="social-icon" target="_blank" rel="noopener noreferrer"><i className="fa fa-facebook"></i></a>
+            <a href="https://twitter.com" className="social-icon" target="_blank" rel="noopener noreferrer"><i className="fa fa-twitter"></i></a>
+            <a href="https://instagram.com" className="social-icon" target="_blank" rel="noopener noreferrer"><i className="fa fa-instagram"></i></a>
+            <a href="https://linkedin.com" className="social-icon" target="_blank" rel="noopener noreferrer"><i className="fa fa-linkedin"></i></a>
           </div>
         </div>
       </div>

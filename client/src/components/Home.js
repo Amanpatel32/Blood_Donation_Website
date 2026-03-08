@@ -1,9 +1,8 @@
 import React, { useRef } from "react";
-import { motion, useInView } from "framer-motion";
+import { motion } from "framer-motion";
 
 function Home() {
   const statsRef = useRef(null);
-  const isInView = useInView(statsRef, { once: true }); // Trigger animation only once
 
   return (
     <div>
