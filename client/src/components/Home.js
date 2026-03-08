@@ -1,9 +1,7 @@
-import React, { useRef } from "react";
+import React from "react";
 import { motion } from "framer-motion";
 
 function Home() {
-  const statsRef = useRef(null);
-
   return (
     <div>
       <header
